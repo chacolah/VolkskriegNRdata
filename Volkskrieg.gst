@@ -4610,7 +4610,7 @@ If the Volksheld is downed or killed all attack rolls made by this formation are
         <entryLink targetId="007c-6e44-454d-36eb" id="2f85-0f71-4e01-602e" type="selectionEntry" name="Pistole-55 Luger" hidden="true" collective="false"/>
         <entryLink targetId="95bf-877d-1c5d-a242" id="13e9-981c-bb25-8ea8" type="selectionEntry" name="Bayonet" hidden="false" collective="false"/>
         <entryLink targetId="e37a-3325-d765-68b3" id="1c1d-ec46-5854-f25d" type="selectionEntry" name="Blitzwerfenpistole-59" hidden="true" collective="false"/>
-        <entryLink targetId="fe59-0e7c-eee3-f449" id="0274-f89a-8b05-9b5f" type="selectionEntry" name="Maschinenpistole-54 Schnellfeuer" hidden="true" collective="false"/>
+        <entryLink targetId="fe59-0e7c-eee3-f449" id="0274-f89a-8b05-9b5f" type="selectionEntry" name="Maschinenpistole-52 Schnellfeuer" hidden="true" collective="false"/>
         <entryLink targetId="fc7c-bb63-86be-b69a" id="763b-f2e1-9a12-c8c9" type="selectionEntry" name="Colt M1912A1" hidden="true" collective="false"/>
         <entryLink targetId="444d-2a02-98a7-d692" id="0b04-3e8a-0d13-f15e" type="selectionEntry" name="Klappspaten 38" hidden="true" collective="false"/>
         <entryLink targetId="1043-20ce-01ff-41b0" id="a765-37dc-3ba6-953b" type="selectionEntry" name="General Electric M1958 Amplified Light Pistol" hidden="true" collective="false"/>
@@ -16832,7 +16832,7 @@ This rule is automatically removed from this profile after (x) turns.</descripti
         <entryLink import="true" name="Conversion Kits" hidden="false" id="fa5b-270f-aacb-0541" type="selectionEntryGroup" targetId="5223-84c3-383e-92f0"/>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Maschinenpistole-54 Schnellfeuer" hidden="true" id="fe59-0e7c-eee3-f449" collective="false">
+    <selectionEntry type="upgrade" import="true" name="Maschinenpistole-52 Schnellfeuer" hidden="true" id="fe59-0e7c-eee3-f449" collective="false">
       <costs>
         <cost name="Rm" typeId="7439-07e0-82ef-c431" value="20"/>
       </costs>
@@ -16840,19 +16840,19 @@ This rule is automatically removed from this profile after (x) turns.</descripti
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bd22-1017-4bf8-dbd0"/>
       </constraints>
       <profiles>
-        <profile name="Maschinenpistole-54 Schnellfeuer" typeId="13eb-a53b-a583-5387" typeName="Equipment Stats" hidden="false" id="1cb7-6106-0881-5b81">
+        <profile name="Maschinenpistole-52 Schnellfeuer" typeId="13eb-a53b-a583-5387" typeName="Equipment Stats" hidden="false" id="1cb7-6106-0881-5b81">
           <characteristics>
             <characteristic name="MOB" typeId="8663-15fe-1559-12b8">-</characteristic>
             <characteristic name="RNG" typeId="808e-7a55-4969-f2bb">18</characteristic>
             <characteristic name="ROT" typeId="eb20-68aa-3af1-db2f">-</characteristic>
             <characteristic name="ACC" typeId="84b5-b5ed-e973-b702">+2</characteristic>
             <characteristic name="FP" typeId="82e2-9a79-6c43-5056">2</characteristic>
-            <characteristic name="RoF" typeId="0908-2b89-6f22-5186">2</characteristic>
+            <characteristic name="RoF" typeId="0908-2b89-6f22-5186">3</characteristic>
             <characteristic name="CAP" typeId="34b3-dd42-f45e-e807">-</characteristic>
             <characteristic name="ARM" typeId="7be1-9d43-d1fb-960a">-</characteristic>
             <characteristic name="DUR" typeId="4f35-654d-7514-6eda">-</characteristic>
             <characteristic name="TYPE" typeId="9a48-6489-0584-2aae">Sidearm</characteristic>
-            <characteristic name="Rules" typeId="556d-f99b-9ae9-1e73">Muzzle, Underslung</characteristic>
+            <characteristic name="Rules" typeId="556d-f99b-9ae9-1e73">Muzzle, Stock, Underslung</characteristic>
           </characteristics>
           <attributes>
             <attribute name="Rules" typeId="ddde-92bb-030b-66d1"/>
@@ -19040,8 +19040,9 @@ This rule is automatically removed from this profile after (x) turns.</descripti
                     <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="e73c-b8c7-9dbc-01f1" shared="true"/>
                     <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="bf68-8ed8-b6aa-d91e" shared="true"/>
                     <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="fe59-0e7c-eee3-f449" shared="true"/>
-                    <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="007c-6e44-454d-36eb" shared="true"/>
+                    <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="a1fb-82e6-1bb3-b077" shared="true" childName="Pistole-52 Mauser"/>
                     <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="424c-8f66-8e1f-d0f2" shared="true"/>
+                    <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="007c-6e44-454d-36eb" shared="true"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -22822,6 +22823,99 @@ Additionally, they have the Carrier(6) rule, and have mapwide RC(10) on any hex 
         <entryLink import="true" name="Underslung Upgrades" hidden="false" id="67f4-4b6c-57dd-905e" type="selectionEntryGroup" targetId="d637-62af-5c3f-c5e3"/>
         <entryLink import="true" name="Sight Upgrades" hidden="false" id="cf1d-87a6-f40e-c1e4" type="selectionEntryGroup" targetId="83a8-edc9-e790-d90e"/>
       </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Pistole-52 Mauser" hidden="true" id="a1fb-82e6-1bb3-b077" collective="false">
+      <modifiers>
+        <modifier type="decrement" value="5" field="7439-07e0-82ef-c431">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="roster" childId="897a-db0b-4037-0669" shared="true"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" value="false" field="hidden">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="primary-catalogue" childId="bd9f-1f73-7047-5a76" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" childName="Campaign Manager"/>
+                <condition type="instanceOf" value="1" field="selections" scope="primary-catalogue" childId="1ddf-beb7-26d2-ef25" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+                <condition type="instanceOf" value="1" field="selections" scope="primary-catalogue" childId="4ec2-d35d-251c-9f63" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+                <condition type="instanceOf" value="1" field="selections" scope="primary-catalogue" childId="2cf2-5ea1-257f-7a06" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+                <condition type="instanceOf" value="1" field="selections" scope="primary-catalogue" childId="ecb8-8363-7111-1c17" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false" childName="Former Reich/ Volksfront-Volkssturm"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="divide" value="2" field="7439-07e0-82ef-c431">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="parent" childId="any" shared="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <costs>
+        <cost name="Rm" typeId="7439-07e0-82ef-c431" value="15"/>
+      </costs>
+      <constraints>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="59a5-59ae-223c-cb67"/>
+      </constraints>
+      <infoLinks>
+        <infoLink name="Muzzle" id="3e84-d310-c73c-8071" hidden="false" type="rule" targetId="7498-0a5d-0c52-ef6c"/>
+        <infoLink name="Holdout" id="63c1-05f8-469a-644c" hidden="false" type="rule" targetId="cb91-d908-615c-ee4d"/>
+      </infoLinks>
+      <entryLinks>
+        <entryLink import="true" name="Muzzle Upgrades" hidden="false" id="af0b-de72-324c-017d" type="selectionEntryGroup" targetId="d392-edda-29f7-df9e"/>
+        <entryLink import="true" name="Conversion Kits" hidden="false" id="b85d-258e-ac44-28a3" type="selectionEntryGroup" targetId="5223-84c3-383e-92f0"/>
+      </entryLinks>
+      <profiles>
+        <profile name="Pistole-52 Mauser" typeId="13eb-a53b-a583-5387" typeName="Equipment Stats" hidden="false" id="7191-ba22-7172-670e">
+          <characteristics>
+            <characteristic name="MOB" typeId="8663-15fe-1559-12b8">-</characteristic>
+            <characteristic name="RNG" typeId="808e-7a55-4969-f2bb">18&quot;</characteristic>
+            <characteristic name="ROT" typeId="eb20-68aa-3af1-db2f">-</characteristic>
+            <characteristic name="ACC" typeId="84b5-b5ed-e973-b702">+2</characteristic>
+            <characteristic name="FP" typeId="82e2-9a79-6c43-5056">2</characteristic>
+            <characteristic name="RoF" typeId="0908-2b89-6f22-5186">2</characteristic>
+            <characteristic name="CAP" typeId="34b3-dd42-f45e-e807">-</characteristic>
+            <characteristic name="ARM" typeId="7be1-9d43-d1fb-960a">-</characteristic>
+            <characteristic name="DUR" typeId="4f35-654d-7514-6eda">-</characteristic>
+            <characteristic name="TYPE" typeId="9a48-6489-0584-2aae">Sidearm</characteristic>
+            <characteristic name="Rules" typeId="556d-f99b-9ae9-1e73">Muzzle, Stock</characteristic>
+          </characteristics>
+          <modifiers>
+            <modifier type="cumulative-add" value="1" field="84b5-b5ed-e973-b702">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="roster" childId="897a-db0b-4037-0669" shared="true" includeChildSelections="true" includeChildForces="true" childName="Volksfront Militia"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Stock Upgrades" id="0c7b-9ad6-c338-8190" hidden="false">
+          <selectionEntries>
+            <selectionEntry type="upgrade" import="true" name="Mauser Pistolenschaft" hidden="true" id="92cc-e5cf-eebd-9dfc">
+              <costs>
+                <cost name="Rm" typeId="7439-07e0-82ef-c431" value="10"/>
+              </costs>
+              <profiles>
+                <profile name="Mauser Pistolenschaft" typeId="13eb-a53b-a583-5387" typeName="Equipment Stats" hidden="false" id="6858-f62f-7b90-f62c">
+                  <characteristics>
+                    <characteristic name="MOB" typeId="8663-15fe-1559-12b8">-1</characteristic>
+                    <characteristic name="RNG" typeId="808e-7a55-4969-f2bb">-</characteristic>
+                    <characteristic name="ROT" typeId="eb20-68aa-3af1-db2f">-</characteristic>
+                    <characteristic name="ACC" typeId="84b5-b5ed-e973-b702">+1</characteristic>
+                    <characteristic name="FP" typeId="82e2-9a79-6c43-5056">-</characteristic>
+                    <characteristic name="RoF" typeId="0908-2b89-6f22-5186">-</characteristic>
+                    <characteristic name="CAP" typeId="34b3-dd42-f45e-e807">-</characteristic>
+                    <characteristic name="ARM" typeId="7be1-9d43-d1fb-960a">-</characteristic>
+                    <characteristic name="DUR" typeId="4f35-654d-7514-6eda">-</characteristic>
+                    <characteristic name="TYPE" typeId="9a48-6489-0584-2aae">Stock</characteristic>
+                    <characteristic name="Rules" typeId="556d-f99b-9ae9-1e73">Detachable</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedProfiles>
